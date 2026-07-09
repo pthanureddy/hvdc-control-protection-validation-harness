@@ -1,0 +1,21 @@
+{
+  "scenarios": [
+    {
+      "name": "nominal_current_step",
+      "description": "Current order step with no protection trip expected."
+    },
+    {
+      "name": "overcurrent_fault",
+      "description": "Fault injection drives measured current over the protection threshold."
+    },
+    {
+      "name": "undervoltage_trip",
+      "description": "DC voltage sag shall latch trip and block breaker close."
+    },
+    {
+      "name": "noisy_measurement_filtering",
+      "description": "Injected measurement noise shall be attenuated by the low-pass filter."
+    }
+  ]
+}
+

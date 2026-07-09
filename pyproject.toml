@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hvdc-control-protection-validation-harness"
+version = "0.1.0"
+description = "Requirements-based validation harness for simplified HVDC converter control and protection logic."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{name = "Thanu Reddy Pathipati"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[project.scripts]
+hvdc-validate = "hvdc_validation.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["hvdc_validation*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+
