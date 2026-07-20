@@ -48,6 +48,40 @@ class RequirementResult:
 
 
 @dataclass(frozen=True)
+class RequirementRecord:
+    requirement_id: str
+    title: str
+    discipline: str
+    priority: str
+    lifecycle_status: str
+    verification_method: str
+    scenario: str
+    source: str
+
+
+@dataclass(frozen=True)
+class VerificationRecord:
+    requirement_id: str
+    title: str
+    discipline: str
+    priority: str
+    lifecycle_status: str
+    verification_method: str
+    scenario: str
+    source: str
+    verification_status: str
+    metric: float | None
+    detail: str
+
+
+@dataclass(frozen=True)
+class RequirementKpi:
+    metric: str
+    value: float
+    unit: str
+
+
+@dataclass(frozen=True)
 class ScenarioResult:
     name: str
     samples: list[Sample]
@@ -77,4 +111,3 @@ class ValidationSummary:
     @property
     def failed_requirements(self) -> int:
         return self.total_requirements - self.passed_requirements
-

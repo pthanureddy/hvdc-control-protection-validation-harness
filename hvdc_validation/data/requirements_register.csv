@@ -1,0 +1,6 @@
+requirement_id,title,discipline,priority,lifecycle_status,verification_method,scenario,source
+REQ-CCL-001,Limit current-order rate of change,Control,Medium,Approved,Scenario analysis,nominal_current_step,Portfolio system specification
+REQ-CCL-002,Track nominal current order within tolerance,Control,Medium,Approved,Scenario analysis,nominal_current_step,Portfolio system specification
+REQ-PRT-001,Latch overcurrent trip within response window,Protection,High,Approved,Fault-injection scenario,overcurrent_fault,Portfolio system specification
+REQ-PRT-002,Trip and block breaker close after undervoltage,Protection,High,Approved,Fault-injection scenario,undervoltage_trip,Portfolio system specification
+REQ-DSP-001,Reduce injected measurement noise,Signal Processing,Medium,Approved,Signal-analysis scenario,noisy_measurement_filtering,Portfolio system specification
