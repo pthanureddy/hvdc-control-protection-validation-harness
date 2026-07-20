@@ -20,7 +20,9 @@ hvdc-validate = "hvdc_validation.cli:main"
 [tool.setuptools.packages.find]
 include = ["hvdc_validation*"]
 
+[tool.setuptools.package-data]
+hvdc_validation = ["data/*.csv"]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 addopts = "-q"
-
